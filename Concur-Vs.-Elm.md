@@ -1,4 +1,4 @@
-Concur is strictly more powerful, while also being easier to use than Elm + The Elm Architecture.
+Concur is strictly more powerful, while also being easier to use than The Elm Architecture.
 
 1. With Concur, there's no magic with effects and actions involved. A 'Widget' means a very simple thing - A section of UI which returns a value. Using this single concept, it's trivial to recreate the Elm architecture, but while remaining in full control, and understanding every step of the process.
 
